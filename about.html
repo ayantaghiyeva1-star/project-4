@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">My<span>Portfolio</span></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>About Me</h1>
+        <p>
+          Replace this text with an introduction to your background, studies,
+          and interests. You can adapt it for your course requirements.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-inner two-columns">
+          <div>
+            <h2>Background</h2>
+            <p>
+              Describe your educational background, major, and relevant courses.
+              Mention any certifications or workshops you have completed.
+            </p>
+            <p>
+              You can also include your personal story: why you chose this field
+              and what motivates you.
+            </p>
+          </div>
+          <div>
+            <h2>Qualifications & Skills</h2>
+            <ul class="pill-list">
+              <li>Example: HTML, CSS, JavaScript</li>
+              <li>Example: Python / Data Analysis</li>
+              <li>Example: Teamwork & Communication</li>
+              <li>Example: Problem Solving</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <h2>Activities & Experience</h2>
+          <p>
+            List relevant activities you have conducted, both within and
+            outside this course. This can include:
+          </p>
+          <ul class="nice-list">
+            <li>Course projects or assignments you are proud of</li>
+            <li>Clubs, competitions, or hackathons</li>
+            <li>Volunteer work or internships</li>
+            <li>Personal learning projects</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Your Name Here. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | My Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">My<span>Portfolio</span></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active">Projects</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Projects</h1>
+        <p>
+          Showcase selected projects from this course and beyond. You can link
+          to GitHub repositories, live demos, or reports.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-inner project-grid">
+          <article class="project-card">
+            <h2>Project One</h2>
+            <p class="project-meta">Course / Personal • 2026</p>
+            <p>
+              Short description of what this project does, what tools you used,
+              and what you learned from it.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Project Two</h2>
+            <p class="project-meta">Course / Personal • 2026</p>
+            <p>
+              Another example project. Replace these placeholders with your own
+              work from this or other courses.
+            </p>
+            <div class="project-tags">
+              <span>Python</span><span>Data</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Project Three</h2>
+            <p class="project-meta">Course / Personal • 2026</p>
+            <p>
+              Briefly describe the purpose, your role, and the impact or
+              results.
+            </p>
+            <div class="project-tags">
+              <span>Teamwork</span><span>Research</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Your Name Here. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+  </html>
