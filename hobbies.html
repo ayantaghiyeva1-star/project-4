@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobbies | Ayan Taghiyeva</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Ayan<span>Portfolio</span></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="hobbies.html" class="active">Hobbies</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Hobbies</h1>
+        <p>
+          Outside of coding, I enjoy activities that keep me creative, curious,
+          and balanced. These hobbies help me bring fresh ideas into my work.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-inner project-grid">
+          <article class="project-card">
+            <h2>Photography</h2>
+            <p class="project-meta">Creative</p>
+            <p>
+              I like capturing city life and nature scenes. Photography has
+              improved my attention to detail and visual storytelling.
+            </p>
+            <div class="project-tags">
+              <span>Composition</span><span>Editing</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Reading</h2>
+            <p class="project-meta">Learning</p>
+            <p>
+              I read books on personal growth, technology trends, and design to
+              keep expanding my perspective and problem-solving mindset.
+            </p>
+            <div class="project-tags">
+              <span>Technology</span><span>Self-Development</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Travel</h2>
+            <p class="project-meta">Exploration</p>
+            <p>
+              Discovering new places and cultures inspires me and often sparks
+              new ideas for user-centered design and communication.
+            </p>
+            <div class="project-tags">
+              <span>Culture</span><span>Inspiration</span>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Ayan Taghiyeva. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+</html>
