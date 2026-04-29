@@ -398,6 +398,20 @@ img {
   gap: 0.75rem;
 }
 
+.about-photo-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.about-photo {
+  width: min(320px, 82vw);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow: var(--shadow-soft);
+}
+
 /* Footer */
 
 .site-footer {
