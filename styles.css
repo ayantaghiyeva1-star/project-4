@@ -361,6 +361,43 @@ img {
   border: 1px solid rgba(148, 163, 184, 0.5);
 }
 
+.project-link {
+  color: #a5b4fc;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-decoration-color: rgba(165, 180, 252, 0.45);
+  text-underline-offset: 0.2rem;
+}
+
+.project-link:hover {
+  color: #c7d2fe;
+}
+
+.contact-card {
+  background: radial-gradient(circle at top, rgba(34, 211, 238, 0.12), transparent 62%),
+    rgba(15, 23, 42, 0.88);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.contact-card h2 {
+  margin: 0 0 0.5rem;
+}
+
+.contact-card p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
 /* Footer */
 
 .site-footer {
