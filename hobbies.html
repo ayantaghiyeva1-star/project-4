@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hobbies | Ayan Taghiyeva</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Ayan<span>Portfolio</span></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="hobbies.html" class="active">Hobbies</a>
+        <a href="game.html">Game</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>Hobbies</h1>
+        <p>
+          Outside of academics, I am quite a creative person
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-inner project-grid">
+          <article class="project-card">
+            <h2>Drawing</h2>
+            <p class="project-meta">Creative</p>
+            <p>
+             
+              I used to draw, I still do it ocasionally.
+            </p>
+            <div class="project-tags">
+             <img src="IMG_8253.jpg" alt="Flower">
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Reading</h2>
+            <p class="project-meta">Learning</p>
+            <p>
+              I read books a lot.
+            </p>
+            <div class="project-tags">
+              <img src="IMG_8256.jpg" alt="My current books">
+            
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h2>Music</h2>
+          
+            <p>
+              I play piano well
+              <img src="IMG_8258.jpg" alt="piano playing">
+            </p>
+            <div class="project-tags">
+            
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Ayan Taghiyeva. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+  </body>
+</html>

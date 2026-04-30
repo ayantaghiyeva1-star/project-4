@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2048 Game | Ayan Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">2026<span>Portfolio</span></div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="game.html" class="active">Game</a>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <h1>2048</h1>
+        <p>
+          Use arrow keys to slide tiles. Merge equal numbers and try to reach
+          2048.
+        </p>
+      </section>
+
+      <section class="section">
+        <div class="section-inner game-wrap">
+          <div class="game-toolbar">
+            <div class="score-card">
+              <span>Score</span>
+              <strong id="score">0</strong>
+            </div>
+            <button id="restartBtn" class="btn primary" type="button">
+              Restart
+            </button>
+          </div>
+
+          <div id="message" class="game-message" aria-live="polite"></div>
+          <div id="board" class="board" aria-label="2048 board"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Ayan Taghiyeva. All rights reserved.</p>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent =
+        new Date().getFullYear().toString();
+    </script>
+    <script src="game.js"></script>
+  </body>
+</html>

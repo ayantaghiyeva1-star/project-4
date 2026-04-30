@@ -398,6 +398,143 @@ img {
   gap: 0.75rem;
 }
 
+.about-photo-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.about-photo {
+  width: min(320px, 82vw);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  box-shadow: var(--shadow-soft);
+}
+
+.game-wrap {
+  max-width: 520px;
+}
+
+.game-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.score-card {
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 0.75rem 1rem;
+  background: rgba(15, 23, 42, 0.88);
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.score-card span {
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.score-card strong {
+  font-size: 1.3rem;
+}
+
+.game-message {
+  min-height: 1.6rem;
+  color: #f8fafc;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.board {
+  background: rgba(15, 23, 42, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 0.8rem;
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6rem;
+}
+
+.tile {
+  aspect-ratio: 1;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 1.45rem;
+  font-weight: 700;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  transition: background-color 0.15s ease;
+}
+
+.tile-0 {
+  background: rgba(51, 65, 85, 0.5);
+  color: transparent;
+}
+
+.tile-2 {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.tile-4 {
+  background: #cbd5e1;
+  color: #0f172a;
+}
+
+.tile-8 {
+  background: #fb923c;
+  color: #0f172a;
+}
+
+.tile-16 {
+  background: #f97316;
+  color: #0f172a;
+}
+
+.tile-32 {
+  background: #ea580c;
+  color: #f8fafc;
+}
+
+.tile-64 {
+  background: #dc2626;
+  color: #f8fafc;
+}
+
+.tile-128 {
+  background: #eab308;
+  color: #0f172a;
+}
+
+.tile-256 {
+  background: #facc15;
+  color: #0f172a;
+}
+
+.tile-512 {
+  background: #84cc16;
+  color: #0f172a;
+}
+
+.tile-1024 {
+  background: #22c55e;
+  color: #0f172a;
+}
+
+.tile-2048 {
+  background: #14b8a6;
+  color: #f8fafc;
+}
+
 /* Footer */
 
 .site-footer {
@@ -441,5 +578,9 @@ img {
   .nav {
     gap: 1rem;
     font-size: 0.9rem;
+  }
+
+  .tile {
+    font-size: 1.2rem;
   }
 }
