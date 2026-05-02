@@ -19,11 +19,7 @@
     </header>
     <main class="page">
       <section class="section">
-        <div class="section-inner about-photo-wrap">
-        
-         
-          
-        </div>
+        <div class="section-inner about-photo-wrap"></div>
       </section>
       <section class="page-header">
         <h1>About Me</h1>
@@ -31,7 +27,17 @@
           Despite my love to tech, I am social person and value communication skills as they are key to success.
         </p>
       </section>
-<img src="IMG_5390 2.jpg" alt="F1">
+
+      <section class="section">
+        <div class="section-inner">
+          <img
+            src="IMG_5390 2.jpg"
+            alt="F1 volunteering photo"
+            class="about-inline-photo"
+          />
+        </div>
+      </section>
+
       <section class="section">
         <div class="section-inner two-columns">
           <div>
@@ -40,10 +46,11 @@
               Volunteering activities.
             </p>
             <p>
-               I do volunteering activities to improve my communication skills andengagement into social activities. Meanwhile, they improved my working under pressure skill.
+               I do volunteering activities to improve my communication skills and engagement into social activities. Meanwhile, they improved my working under pressure skill.
             </p>
           </div>
-          
+        </div>
+      </section>
 
       <section class="section">
         <div class="section-inner">
@@ -62,11 +69,21 @@
     </main>
 
     <footer class="site-footer">
-      <p>© <span id="year"></span> Ayan Taghiyeva. All rights reserved
+      <p>© <span id="year"></span> Ayan Taghiyeva. All rights reserved.</p>
+      <p class="design-credit">
+        Visual direction influenced by
+        <a
+          href="https://dribbble.com/shots/24978876-Personal-Portfolio-Website-Design"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Personal Portfolio Website Design (Dribbble)</a>.
+        Implemented as original HTML/CSS; not a pixel-perfect copy.
+      </p>
+    </footer>
 
     <script>
       document.getElementById("year").textContent =
         new Date().getFullYear().toString();
     </script>
   </body>
-  </html>
+</html>
